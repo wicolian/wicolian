@@ -4,16 +4,16 @@
   <tr>
     <td valign="top" width="58%">
       <h1 align="left">hey, i'm <strong>koushik venkatesan</strong></h1>
-      <p align="left"><sub>founding design engineer at <a href="https://www.usedatabrain.com">Databrain</a> · AI-native 0→1 builder · design, product, GTM</sub></p>
+      <p align="left"><sub>head of product &amp; engineering at <a href="https://www.usedatabrain.com">Databrain</a>. i also make music as <a href="https://www.kelashik.com/music">kelashik</a></sub></p>
       <p align="left">
         <a href="https://github.com/wicolian?tab=followers"><img alt="followers" src="https://img.shields.io/github/followers/wicolian?style=flat-square&logo=github&logoColor=white&label=followers&labelColor=0d1117&color=238636"></a>
         <a href="https://github.com/wicolian?tab=repositories&amp;type=public"><img alt="public repositories" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fwicolian&query=%24.public_repos&label=repos%20%28public%20only%29&logo=github&logoColor=white&labelColor=0d1117&color=1f6feb&style=flat-square"></a>
-        <a href="https://kelashik.com"><img alt="website" src="https://img.shields.io/website?url=https%3A%2F%2Fkelashik.com&style=flat-square&logo=googlechrome&label=site&labelColor=0d1117&color=238636"></a>
+        <a href="https://www.kelashik.com"><img alt="website" src="https://img.shields.io/website?url=https%3A%2F%2Fkelashik.com&style=flat-square&logo=googlechrome&label=site&labelColor=0d1117&color=238636"></a>
         <a href="https://www.linkedin.com/in/kelashik/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-kelashik-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117"></a>
         <a href="mailto:contact@kelashik.com"><img alt="email" src="https://img.shields.io/badge/email-contact%40kelashik.com-8b949e?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117"></a>
       </p>
       <p align="left">
-        founder-minded builder — i care about where <strong>design, distribution, and systems</strong> meet: sites, funnels, AI workflows, and GTM that actually ships.
+        i work out what to build, design how it works, and ship the code with the team. databrain lets software companies put analytics inside their own product.
       </p>
     </td>
     <td valign="top" align="right" width="42%">
@@ -32,29 +32,23 @@
 <table>
   <tr>
     <td valign="top" width="22%"><strong>working</strong></td>
-    <td valign="top">founding design engineer at <strong>Databrain</strong>: v2 redesign, design system in Figma and code, AI Copilot, internal tools</td>
+    <td valign="top">leading product and engineering at <a href="https://www.usedatabrain.com"><strong>Databrain</strong></a>: embedded dashboards, AI analytics and developer tools</td>
   </tr>
   <tr>
     <td valign="top"><strong>open-sourced</strong></td>
-    <td valign="top"><a href="https://github.com/wicolian/sako"><strong>Sako</strong></a>: the full stack of my design-subscription startup. Landing page, client portal, studio, API, AI GTM app, 44 n8n workflows, Terraform, and the founder playbooks. $9K MRR at peak, built solo with AI agents</td>
+    <td valign="top"><a href="https://github.com/wicolian/sako"><strong>Sako</strong></a>: everything behind my last startup, in one repo. landing page, client portal, studio, API, workflows, Terraform and playbooks</td>
   </tr>
   <tr>
-    <td valign="top"><strong>available for</strong></td>
-    <td valign="top">paid <strong>forward-deployed engineering (FDE)</strong> and freelance sessions: product, design and GTM systems built with AI agents. <a href="https://kelashik.com">kelashik.com</a></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>support</strong></td>
-    <td valign="top">if Sako saved you time, <a href="https://github.com/sponsors/wicolian">sponsor me</a> or ⭐ the repo</td>
+    <td valign="top"><strong>side projects</strong></td>
+    <td valign="top"><a href="https://ticketfind.vercel.app"><strong>ticketfind</strong></a> pings me when cinema seats open up. <a href="https://github.com/wicolian/boxdeck"><strong>boxdeck</strong></a> shows what my AI agents are doing</td>
   </tr>
 </table>
-
-<p align="left"><sub>fun fact: i probably care more about landing page clarity and conversion flow than i should.</sub></p>
 
 <br>
 
 <h2 align="left">things i build with</h2>
 
-<p align="left"><sub>core stack — i pull in AWS, data, and tooling as projects need them</sub></p>
+<p align="left"><sub>the tools i use most</sub></p>
 
 <table>
   <tr>
@@ -144,48 +138,41 @@
 <table>
   <tr>
     <td valign="top" width="33%">
-      <strong>design engineering</strong><br>
-      <sub>design systems in Figma and code, AI-native product work</sub>
+      <strong>embedded analytics</strong><br>
+      <sub>dashboards that live inside our customers' products and look like they were built there</sub>
     </td>
     <td valign="top" width="33%">
-      <strong>growth systems</strong><br>
-      <sub>outbound, funnels, landing pages, analytics, conversion</sub>
+      <strong>AI analytics</strong><br>
+      <sub>ask a question in plain words, get a chart, and open the SQL behind it</sub>
     </td>
     <td valign="top" width="34%">
-      <strong>product + design</strong><br>
-      <sub>interfaces, design systems, motion, web that moves pipeline</sub>
+      <strong>design engineering</strong><br>
+      <sub>one design system in Figma and code, and AI agents in the daily work</sub>
     </td>
   </tr>
 </table>
 
 <br>
 
-<h2 align="left">selected project clusters</h2>
+<h2 align="left">open repos</h2>
 
-| area | repos |
+| repo | what it is |
 | --- | --- |
-| **Sako (open source)** | [`sako`](https://github.com/wicolian/sako): the whole company in one repo |
-| **tools** | [`likeability`](https://github.com/wicolian/likeability) · [`boxdeck`](https://github.com/wicolian/boxdeck) · [`kelaskills`](https://github.com/wicolian/kelaskills) |
-| **experiments** | `trust-ledger` · `cutflow` · `daysleft` · `prolancing` |
-| **learning / references** | `ai-engineering-hub` · `system-prompts-and-models-of-ai-tools` · `cs50edx` |
-
-<br>
-
-<h2 align="left">resume &amp; work</h2>
-
-<p align="left">
-  <a href="https://kelashik.com"><strong>kelashik.com</strong></a> — projects &amp; work<br>
-  <a href="https://www.kelashik.com/portfolio/sako-gtm-product-system"><strong>Sako case study</strong></a> — $0 to $9K MRR on a $500 budget<br>
-  <a href="https://drive.google.com/file/d/1m4AAbSeMTHbcW8wVhmBRYMeILx4wMUF0/view?usp=sharing"><strong>background / CV (pdf)</strong></a>
-</p>
+| [`sako`](https://github.com/wicolian/sako) | the whole company in one repo. [read the case study](https://www.kelashik.com/portfolio/sako-gtm-product-system) |
+| [`ticketfind`](https://github.com/wicolian/ticketfind) | get a ping when seats open. [try it](https://ticketfind.vercel.app) |
+| [`boxdeck`](https://github.com/wicolian/boxdeck) | one page that shows what runs on a remote dev machine |
+| [`likeability`](https://github.com/wicolian/likeability) | honest feedback on a design, with no account needed. [try it](https://www.likeability.fyi) |
+| [`kelaskills`](https://github.com/wicolian/kelaskills) | the agent skills i use every day |
 
 <br>
 
 <h2 align="left">connect</h2>
 
 <p align="left">
-  <a href="https://kelashik.com"><strong>website</strong></a>
-  &nbsp;·&nbsp;
+  <a href="https://www.kelashik.com"><strong>website</strong></a>
+  &nbsp;&nbsp;
+  <a href="https://www.kelashik.com/portfolio"><strong>work</strong></a>
+  &nbsp;&nbsp;
   <a href="mailto:contact@kelashik.com"><strong>email</strong></a>
 </p>
 <p align="left">
@@ -195,5 +182,5 @@
   &nbsp;
   <a href="https://www.instagram.com/kelashik/" title="Instagram"><img src="https://api.iconify.design/simple-icons/instagram.svg?color=%23E4405F" width="28" height="28" alt="Instagram" /></a>
   &nbsp;
-  <a href="https://www.youtube.com/channel/UCf29blibBFSHmo75hbnifjA" title="YouTube"><img src="https://api.iconify.design/simple-icons/youtube.svg?color=%23FF0000" width="28" height="28" alt="YouTube" /></a>
+  <a href="https://www.youtube.com/@kelashikrecords" title="YouTube"><img src="https://api.iconify.design/simple-icons/youtube.svg?color=%23FF0000" width="28" height="28" alt="YouTube" /></a>
 </p>
